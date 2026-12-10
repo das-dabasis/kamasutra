@@ -1,5 +1,12 @@
 # KamaSutra
 
+Double-click `run_browser.bat` to open the same browser interface used by Nandi.
+The launcher uses the neighboring `Nandi` folder and its Python environment.
+Both apps share the same saved links, labels, and summaries. Use **Research
+links** to read and reopen saved entries, and **Collect page links** to add new
+ones. Generate AI summaries in Nandi. Opening the window does not start Tor;
+use **Open Tor** or **Go** when ready.
+
 A Windows Python script that launches an installed Tor Browser with Selenium,
 uses Tesseract OCR to locate its **Connect** button, and checks the connection at
 https://check.torproject.org/.
